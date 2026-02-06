@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOTBALL - The Beautiful Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">FOOTBALL.WORLD</div>
+        <nav class="nav">
+            <a href="#history">HISTORY</a>
+            <a href="#leagues">LEAGUES</a>
+            <a href="#stats">STATISTICS</a>
+            <a href="#players">LEGENDS</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>FOOTBALL</h1>
+                <p>The Sport That Unites Billions Across the Globe</p>
+            </div>
+        </section>
+
+        <section class="match-simulator" id="simulator">
+            <h2>MATCH SIMULATOR</h2>
+            <div class="simulator-container">
+                <div class="team home-team-sim">
+                    <div class="team-badge">FC</div>
+                    <h3>Home Team</h3>
+                    <div class="simulator-score" id="homeScore">0</div>
+                    <div class="stat-line">Possession: <span id="homePossession">45</span>%</div>
+                    <div class="stat-line">Shots: <span id="homeShots">6</span></div>
+                    <div class="stat-line">Passes: <span id="homePasses">342</span></div>
+                </div>
+
+                <div class="match-center">
+                    <div class="time-display" id="matchTime">45:00</div>
+                    <div class="match-period" id="matchPeriod">FIRST HALF</div>
+                    <button class="sim-btn" id="simStartBtn">START MATCH</button>
+                    <button class="sim-btn" id="simResetBtn">RESET</button>
+                </div>
+
+                <div class="team away-team-sim">
+                    <div class="team-badge">AWY</div>
+                    <h3>Away Team</h3>
+                    <div class="simulator-score" id="awayScore">0</div>
+                    <div class="stat-line">Possession: <span id="awayPossession">55</span>%</div>
+                    <div class="stat-line">Shots: <span id="awayShots">8</span></div>
+                    <div class="stat-line">Passes: <span id="awayPasses">398</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="history-section" id="history">
+            <h2>HISTORY OF FOOTBALL</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1863</div>
+                    <div class="timeline-content">
+                        <h3>Birth of Modern Football</h3>
+                        <p>The Football Association established in England. The first standardized rules of the game were written, creating the foundation for modern football.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">1900</div>
+                    <div class="timeline-content">
+                        <h3>International Expansion</h3>
+                        <p>Football spreads across Europe, South America, and beyond. Clubs begin forming international competitions and the sport becomes truly global.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">1930</div>
+                    <div class="timeline-content">
+                        <h3>First World Cup</h3>
+                        <p>Uruguay hosts the inaugural FIFA World Cup. 13 nations compete, establishing football as the world's premier sporting event.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">1960</div>
+                    <div class="timeline-content">
+                        <h3>European Cup Founded</h3>
+                        <p>The European Cup competition launches, bringing together the best clubs from across Europe and creating legendary rivalries.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">1992</div>
+                    <div class="timeline-content">
+                        <h3>Premier League Revolution</h3>
+                        <p>The English Premier League launches, transforming football with unprecedented investment, technology, and global reach.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3>Modern Era</h3>
+                        <p>Football reaches unprecedented heights with 5 billion viewers globally, cutting-edge analytics, and technology-driven gameplay.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="leagues-section" id="leagues">
+            <h2>MAJOR LEAGUES</h2>
+            <div class="leagues-grid">
+                <div class="league-card">
+                    <div class="league-header premier">
+                        <h3>PREMIER LEAGUE</h3>
+                        <span class="country">England</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1992</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">20</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Annual Value</span>
+                            <span class="value">9.2B USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">1.5 Billion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="league-card">
+                    <div class="league-header laliga">
+                        <h3>LA LIGA</h3>
+                        <span class="country">Spain</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1929</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">20</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Annual Value</span>
+                            <span class="value">5.8B USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">1.2 Billion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="league-card">
+                    <div class="league-header serie">
+                        <h3>SERIE A</h3>
+                        <span class="country">Italy</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1929</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">20</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Annual Value</span>
+                            <span class="value">4.2B USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">900 Million</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="league-card">
+                    <div class="league-header bundesliga">
+                        <h3>BUNDESLIGA</h3>
+                        <span class="country">Germany</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1963</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">18</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Annual Value</span>
+                            <span class="value">4.9B USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">800 Million</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="league-card">
+                    <div class="league-header ligue">
+                        <h3>LIGUE 1</h3>
+                        <span class="country">France</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1932</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">18</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Annual Value</span>
+                            <span class="value">3.1B USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">650 Million</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="league-card">
+                    <div class="league-header world">
+                        <h3>WORLD CUP</h3>
+                        <span class="country">Global</span>
+                    </div>
+                    <div class="league-stats">
+                        <div class="stat">
+                            <span class="label">Founded</span>
+                            <span class="value">1930</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Teams</span>
+                            <span class="value">32-48</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Prize Pool</span>
+                            <span class="value">440M USD</span>
+                        </div>
+                        <div class="stat">
+                            <span class="label">Global Viewers</span>
+                            <span class="value">5 Billion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section" id="stats">
+            <h2>FOOTBALL BY THE NUMBERS</h2>
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-number">5B</div>
+                    <div class="stat-label">Global Fans</div>
+                    <div class="stat-desc">Nearly one in every person on earth follows football</div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-number">211</div>
+                    <div class="stat-label">National Teams</div>
+                    <div class="stat-desc">More than any other sport in the world</div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-number">40K</div>
+                    <div class="stat-label">Professional Clubs</div>
+                    <div class="stat-desc">Operating globally with millions of players</div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-number">365B</div>
+                    <div class="stat-label">Annual Revenue</div>
+                    <div class="stat-desc">The global football industry's yearly economic impact</div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-number">90</div>
+                    <div class="stat-label">Minutes</div>
+                    <div class="stat-desc">Standard match duration plus injury time</div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-number">11v11</div>
+                    <div class="stat-label">Players</div>
+                    <div class="stat-desc">The fundamental setup that defines the game</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="legends-section" id="players">
+            <h2>FOOTBALL LEGENDS</h2>
+            <div class="legends-grid">
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Pele</h3>
+                        <span class="era">1956-1977</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 757</div>
+                        <div>World Cups: 3</div>
+                        <div>Trophies: 65</div>
+                    </div>
+                    <p>The first global superstar who brought football to the mainstream world.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Diego Maradona</h3>
+                        <span class="era">1976-1997</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 345</div>
+                        <div>World Cups: 1</div>
+                        <div>Trophies: 36</div>
+                    </div>
+                    <p>The magician who single-handedly carried Argentina to World Cup glory in 1986.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Franz Beckenbauer</h3>
+                        <span class="era">1964-1983</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 103</div>
+                        <div>World Cups: 2</div>
+                        <div>Trophies: 71</div>
+                    </div>
+                    <p>The defender who revolutionized the sport and created the modern full-back role.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Johan Cruyff</h3>
+                        <span class="era">1964-1984</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 375</div>
+                        <div>World Cups: 1</div>
+                        <div>Trophies: 54</div>
+                    </div>
+                    <p>The inventor of Total Football and one of the most intelligent players ever.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Zinedine Zidane</h3>
+                        <span class="era">1989-2006</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 159</div>
+                        <div>World Cups: 1</div>
+                        <div>Trophies: 42</div>
+                    </div>
+                    <p>The elegant midfielder whose technique and grace defined an era of football.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Cristiano Ronaldo</h3>
+                        <span class="era">2003-Present</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 890+</div>
+                        <div>World Cups: 1</div>
+                        <div>Trophies: 34+</div>
+                    </div>
+                    <p>The modern icon who redefined athleticism and perfectionism in football.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Lionel Messi</h3>
+                        <span class="era">2004-Present</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Goals: 815+</div>
+                        <div>World Cups: 1</div>
+                        <div>Trophies: 45+</div>
+                    </div>
+                    <p>The magician of the modern era whose dribbling and vision transcends generations.</p>
+                </div>
+
+                <div class="legend-card">
+                    <div class="legend-header">
+                        <h3>Pele's Successor</h3>
+                        <span class="era">Legacy</span>
+                    </div>
+                    <div class="legend-stats">
+                        <div>Era: All Time</div>
+                        <div>Impact: Global</div>
+                        <div>Status: Immortal</div>
+                    </div>
+                    <p>The next generation of legends continues to write the beautiful game's endless story.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="rules-section">
+            <h2>THE RULES OF FOOTBALL</h2>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-number">1</div>
+                    <h3>The Field</h3>
+                    <p>100-130 yards long and 50-100 yards wide with clearly marked lines and goal areas.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-number">2</div>
+                    <h3>The Ball</h3>
+                    <p>Circumference between 68-70 cm and weight between 410-450 grams for consistent play.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-number">3</div>
+                    <h3>Players</h3>
+                    <p>11 players per team including goalkeeper. Maximum 5 substitutions allowed in most leagues.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-number">4</div>
+                    <h3>Match Duration</h3>
+                    <p>Two 45-minute halves with up to 5 minutes injury time. Extra time in knockout stages.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-number">5</div>
+                    <h3>Offside</h3>
+                    <p>A player cannot be nearer to the opponent's goal line than both ball and opponents.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-number">6</div>
+                    <h3>Fouls</h3>
+                    <p>Direct free kicks for contact fouls, indirect for dangerous play. Yellow and red cards.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>FOOTBALL.WORLD - Celebrating the World's Greatest Sport Since 1863</p>
+        <p>The beautiful game unites billions. Passion. Skill. Glory.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
